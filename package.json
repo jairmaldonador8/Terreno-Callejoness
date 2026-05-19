@@ -1,0 +1,12 @@
+{
+  "name": "terreno-callejoness",
+  "version": "1.0.0",
+  "description": "Landing page exclusiva para Hacienda Los Callejones · Montana Realty Co.",
+  "scripts": {
+    "dev": "npx http-server -p 3000 -o",
+    "start": "npx http-server -p 3000"
+  },
+  "keywords": ["real-estate", "montana-realty"],
+  "author": "VITA Studio",
+  "license": "proprietary"
+}
